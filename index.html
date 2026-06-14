@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gudipati Deepika | Computer Science & AI Student Portfolio</title>
+  <meta name="description" content="Portfolio of Gudipati Deepika, a passionate Computer Science and Artificial Intelligence B.Tech student. Explore projects, skills, and academic accomplishments.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.321.0/font/lucide.min.css">
+</head>
+<body>
+
+  <!-- Background Animated Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        deepika<span class="highlight-text">.ai</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <!-- Resume Button in Nav -->
+        <li>
+          <a href="resume.pdf" target="_blank" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">
+            Resume <i class="lucide-external-link" style="width: 14px; height: 14px;"></i>
+          </a>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation Menu">
+        <i class="lucide-menu" id="menu-icon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="section-container hero-grid">
+        <div class="hero-content">
+          <div class="hero-welcome">Welcome to my space</div>
+          <h1 class="hero-title">Hi, I'm <span class="highlight-text">Gudipati Deepika</span></h1>
+          <div class="hero-subtitle">
+            <span id="typing-text"></span><span class="typing-cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            B.Tech Computer Science and Artificial Intelligence student at Madanapalle Institute Of Technology And Sciences. Building high-performance software systems and deploying data-driven ML models.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i class="lucide-arrow-right"></i>
+            </a>
+            <a href="resume.pdf" target="_blank" class="btn btn-secondary">
+              Resume <i class="lucide-external-link"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-art-container">
+            <div class="hero-circle-glow"></div>
+            <div class="hero-circle-glow-2"></div>
+            <div class="hero-card">
+              <div class="hero-card-icon">
+                <i class="lucide-cpu"></i>
+              </div>
+              <h3 class="hero-card-title">Computer Science & AI</h3>
+              <p class="hero-card-sub">B.Tech Student</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-img-wrapper">
+            <!-- Terminal Graphic Mockup -->
+            <div class="about-terminal">
+              <div class="terminal-header">
+                <div class="terminal-dot td-red"></div>
+                <div class="terminal-dot td-yellow"></div>
+                <div class="terminal-dot td-green"></div>
+              </div>
+              <div class="terminal-body">
+                <div class="terminal-line">
+                  <span class="terminal-prompt">deepika@ai-dev:~$</span> cat developer_profile.json
+                </div>
+                <div class="terminal-line terminal-output">
+                  {<br>
+                  &nbsp;&nbsp;"name": "Gudipati Deepika",<br>
+                  &nbsp;&nbsp;"role": "CS & AI Undergraduate",<br>
+                  &nbsp;&nbsp;"skills": ["Java", "MySQL", "HTML/CSS", "Python"],<br>
+                  &nbsp;&nbsp;"interests": ["Machine Learning", "Software Dev"],<br>
+                  &nbsp;&nbsp;"status": "Seeking Internship Opportunities"<br>
+                  }
+                </div>
+                <div class="terminal-line">
+                  <span class="terminal-prompt">deepika@ai-dev:~$</span> _
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-details">
+            <h3 class="highlight-text">Problem Solver & Machine Learning Enthusiast</h3>
+            <p class="about-text">
+              I am an enthusiastic Computer Science and Artificial Intelligence student with strong skills in problem solving, communication, and leadership. Currently pursuing B.Tech, I actively develop skills in Python, Data Structures, and Database Management Systems to build smart systems.
+            </p>
+            <p class="about-text">
+              From coding algorithms in Java to creating predictive ML models and designing interactive frontends, I like translating computational ideas into clean, functional code structures.
+            </p>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-num">9.33</span>
+                <span class="stat-label">B.Tech CGPA</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">4★</span>
+                <span class="stat-label">HackerRank Python</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">2027</span>
+                <span class="stat-label">Graduation Year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="education-timeline">
+          <!-- Timeline Item 1: B.Tech -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-header-info">
+                <div>
+                  <h3 class="timeline-title">Bachelor of Technology (B.Tech) - CS & AI</h3>
+                  <span class="timeline-uni">Madanapalle Institute Of Technology And Sciences, Madanapalle</span>
+                </div>
+                <span class="timeline-date">Sep 2023 - Jun 2027</span>
+              </div>
+              <p class="timeline-desc">
+                Focusing on core software concepts, relational database query optimizations, and cognitive machine learning pipelines.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Academic Performance: Cumulative GPA - 9.33</li>
+                <li>Relevant Topics: Java Full Stack Development, MySQL Database Management, Data Structures & Algorithms, Object-Oriented Programming (OOP)</li>
+                <li>Achievements: Secured a Java certification at HackerRank; active participant in competitive coding contests to improve problem-solving speed.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: Intermediate -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-header-info">
+                <div>
+                  <h3 class="timeline-title">Intermediate (High School)</h3>
+                  <span class="timeline-uni">Government Junior College For Girls, Chandragiri</span>
+                </div>
+                <span class="timeline-date">Mar 2021 - Apr 2023</span>
+              </div>
+              <p class="timeline-desc">
+                Foundational secondary education specializing in mathematics, physics, and basic computer science logic.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Performance: Secured a score of 584</li>
+                <li>Highlights: Developed analytical reasoning and math fundamentals crucial for AI and deep learning systems.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Expertise</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <!-- Languages -->
+          <div class="skills-category">
+            <h3 class="skills-cat-title"><i class="lucide-code-2"></i> Languages</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-perc">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-perc">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases & Web -->
+          <div class="skills-category">
+            <h3 class="skills-cat-title"><i class="lucide-database"></i> Databases & Web</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-perc">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML & CSS</span>
+                  <span class="skill-perc">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="95%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CS Core -->
+          <div class="skills-category">
+            <h3 class="skills-cat-title"><i class="lucide-binary"></i> Core CS</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Structures & Algorithms</span>
+                  <span class="skill-perc">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">OOP (Object-Oriented Programming)</span>
+                  <span class="skill-perc">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Projects</span>
+          <h2 class="section-title">My Projects</h2>
+        </div>
+        <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+          
+          <!-- Project 1: Telegram Motivated Chatbot -->
+          <div class="project-card">
+            <div class="project-img-container">
+              <span class="project-tag">Conversational AI</span>
+              <!-- Premium Custom SVG Graphic representing a Chatbot/Message bubble -->
+              <svg class="project-svg" viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#0c0f1d"/>
+                <!-- Chat Bubbles -->
+                <rect x="40" y="40" width="160" height="50" rx="12" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+                <text x="55" y="62" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="9">USER: Feeling stressed today</text>
+                <text x="55" y="78" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="9">mood_score: 0.35</text>
+
+                <rect x="180" y="110" width="180" height="60" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+                <text x="195" y="132" fill="#10b981" font-family="'Outfit', sans-serif" font-weight="bold" font-size="10">BOT RESPONSE</text>
+                <text x="195" y="148" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="10">"Take a deep breath. You are</text>
+                <text x="195" y="160" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="10">doing great!"</text>
+                
+                <!-- Connection Line -->
+                <path d="M 200 90 L 180 110" stroke="#06b6d4" stroke-width="1" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Telegram Motivated Chatbot</h3>
+              <p class="project-desc">
+                An AI-based conversational chatbot designed to provide emotional support, encouragement, and positive reinforcement. It processes mood status input queries and responds dynamically with motivational quotes and mental well-being support messages.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Telegram API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/gudipatideepika" class="project-link" target="_blank"><i class="lucide-github"></i> GitHub</a>
+                <a href="https://drive.google.com/file/d/1FvXCCvZbfiHxB_fC_n00YBvx4M6Bru0M/view?usp=sharing" class="project-link" target="_blank" rel="noopener noreferrer"><i class="lucide-external-link"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: IPL Winner Prediction -->
+          <div class="project-card">
+            <div class="project-img-container">
+              <span class="project-tag">Machine Learning</span>
+              <!-- Premium Custom SVG Graphic representing IPL Cricket/Probability -->
+              <svg class="project-svg" viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#0c0f1d"/>
+                <!-- Grid Lines -->
+                <line x1="50" y1="20" x2="50" y2="200" stroke="#1c233a" stroke-width="1"/>
+                <line x1="150" y1="20" x2="150" y2="200" stroke="#1c233a" stroke-width="1"/>
+                <line x1="250" y1="20" x2="250" y2="200" stroke="#1c233a" stroke-width="1"/>
+                <line x1="350" y1="20" x2="350" y2="200" stroke="#1c233a" stroke-width="1"/>
+                <line x1="20" y1="50" x2="380" y2="50" stroke="#1c233a" stroke-width="1"/>
+                <line x1="20" y1="110" x2="380" y2="110" stroke="#1c233a" stroke-width="1"/>
+                <line x1="20" y1="170" x2="380" y2="170" stroke="#1c233a" stroke-width="1"/>
+                
+                <!-- Probability curve/chart -->
+                <path d="M 50 160 Q 150 50, 250 130 T 350 40" stroke="#6366f1" stroke-width="4" stroke-linecap="round" fill="none"/>
+                <!-- Highlight dots -->
+                <circle cx="150" cy="88" r="6" fill="#06b6d4" filter="drop-shadow(0 0 8px #06b6d4)"/>
+                <circle cx="350" cy="40" r="6" fill="#10b981" filter="drop-shadow(0 0 8px #10b981)"/>
+                
+                <!-- Graphic details of scoreboard -->
+                <rect x="230" y="25" width="120" height="40" rx="6" fill="#161c2d" stroke="#6366f1" stroke-width="1"/>
+                <text x="240" y="42" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="10">WIN PROBABILITY</text>
+                <text x="240" y="58" fill="#f8fafc" font-family="'Outfit', sans-serif" font-weight="bold" font-size="14">MI: 76.4%</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">IPL Winning Team Prediction</h3>
+              <p class="project-desc">
+                Developed a machine learning model to predict IPL match winners using historical match data and team performance statistics. Performed data preprocessing, feature selection, and exploratory analysis to evaluate classification pipelines.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-Learn</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">Jupyter</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/gudipatideepika" class="project-link" target="_blank"><i class="lucide-github"></i> GitHub</a>
+                <a href="https://colab.research.google.com/drive/1TuJPYLdqindnmHhuhaWoQDoYeK30R4TT?usp=sharing" class="project-link" target="_blank" rel="noopener noreferrer"><i class="lucide-external-link"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Diabetes Prediction -->
+          <div class="project-card">
+            <div class="project-img-container">
+              <span class="project-tag">AI & Health</span>
+              <!-- Premium Custom SVG Graphic representing medical data scan -->
+              <svg class="project-svg" viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#0c0f1d"/>
+                <!-- Heartbeat pulse visual -->
+                <path d="M 30 110 L 120 110 L 135 70 L 150 160 L 165 90 L 180 120 L 190 110 L 260 110 L 275 50 L 290 170 L 305 80 L 320 120 L 330 110 L 370 110" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <!-- Target radar circles -->
+                <circle cx="150" cy="160" r="16" stroke="#ef4444" stroke-width="1" stroke-dasharray="3 3"/>
+                <circle cx="150" cy="160" r="3" fill="#ef4444"/>
+                
+                <circle cx="290" cy="170" r="16" stroke="#ef4444" stroke-width="1" stroke-dasharray="3 3"/>
+                <circle cx="290" cy="170" r="3" fill="#ef4444"/>
+
+                <!-- Readout box -->
+                <rect x="40" y="30" width="110" height="50" rx="6" fill="#161c2d" stroke="#06b6d4" stroke-width="1"/>
+                <text x="50" y="48" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="9">DIAGNOSTIC SCAN</text>
+                <text x="50" y="62" fill="#10b981" font-family="'Outfit', sans-serif" font-weight="bold" font-size="12">STATUS: NORMAL</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Diabetes Prediction</h3>
+              <p class="project-desc">
+                An AI-driven classification pipeline built on clinical patient metrics to early-detect diabetes tendencies. Implements cross-validated Support Vector Machines (SVM) with high precision output scores.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SVM</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Flask</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/gudipatideepika" class="project-link" target="_blank"><i class="lucide-github"></i> GitHub</a>
+                <a href="https://colab.research.google.com/drive/1oxnhMTlomJ4HVhPuowpPFyMt1mwuOuQo?usp=sharing" class="project-link" target="_blank" rel="noopener noreferrer"><i class="lucide-external-link"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Get in Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 class="contact-info-title">Let's build something awesome together!</h3>
+            <p class="contact-info-desc">
+              Whether you want to discuss ML model tuning, Java systems development, or mental wellness chatbots—feel free to drop a message.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="lucide-mail"></i>
+                </div>
+                <div>
+                  <span class="contact-text-title">Email</span>
+                  <div class="contact-text-value">gudipatideepika03@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="lucide-phone"></i>
+                </div>
+                <div>
+                  <span class="contact-text-title">Phone</span>
+                  <div class="contact-text-value">+91 9550370813</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="lucide-map-pin"></i>
+                </div>
+                <div>
+                  <span class="contact-text-title">Location</span>
+                  <div class="contact-text-value">Chittoor, Andhra Pradesh, India</div>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <!-- Linked and GitHub profiles configured with requested URLs -->
+              <a href="https://www.linkedin.com/in/gudipati-deepika-2578122ba" class="social-icon" aria-label="LinkedIn Profile" target="_blank"><i class="lucide-linkedin"></i></a>
+              <a href="https://github.com/gudipatideepika" class="social-icon" aria-label="GitHub Profile" target="_blank"><i class="lucide-github"></i></a>
+              <a href="mailto:gudipatideepika03@gmail.com" class="social-icon" aria-label="Email Address"><i class="lucide-mail"></i></a>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" class="form-input" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-input" placeholder="Your email address" required>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" class="form-input" placeholder="Your message details..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">
+                Send Message <i class="lucide-send"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Toast Modal -->
+  <div class="form-success-toast" id="success-toast">
+    <i class="lucide-check-circle-2 toast-icon"></i>
+    <div>
+      <strong style="display: block; margin-bottom: 2px;">Message Sent!</strong>
+      <span style="font-size: 0.85rem; color: var(--text-secondary);">Thank you, I will get back to you soon.</span>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">deepika<span class="highlight-text">.ai</span></div>
+      <div class="copyright">&copy; 2026 Gudipati Deepika. Built with passion & AI.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
